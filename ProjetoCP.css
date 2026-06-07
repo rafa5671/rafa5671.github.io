@@ -1,0 +1,117 @@
+.minha-imagem {
+  width: 600px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid black;
+  display: block;
+  margin: 0 auto;
+}
+.minha-imagem {
+  transition: 0.3s;
+}
+
+.minha-imagem:hover {
+  transform: scale(1.1);
+}
+
+.minha-imagem2 {
+  width: 600px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid black;
+  display: block;
+  margin: 0 auto;
+}
+.minha-imagem2 {
+  transition: 0.3s;
+}
+
+.minha-imagem2:hover {
+  transform: scale(1.1);
+}
+
+.minha-imagem3 {
+  width: 600px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid black;
+  display: block;
+  margin: 0 auto;
+}
+.minha-imagem3 {
+  transition: 0.3s;
+}
+
+.minha-imagem3:hover {
+  transform: scale(1.1);
+}
+
+.minha-imagem4 {
+  width: 600px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid black;
+  display: block;
+  margin: 0 auto;
+}
+.minha-imagem4 {
+  transition: 0.3s;
+}
+
+.minha-imagem4:hover {
+  transform: scale(1.1);
+}
+.minha-imagem5 {
+  width: 600px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid black;
+  display: block;
+  margin: 0 auto;
+}
+.minha-imagem5 {
+  transition: 0.3s;
+}
+
+.minha-imagem5:hover {
+  transform: scale(1.1);
+}
+
+
+.minha-imagem6 {
+  width: 600px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid black;
+  display: block;
+  margin: 0 auto;
+}
+.minha-imagem6 {
+  transition: 0.3s;
+}
+
+.minha-imagem6:hover {
+  transform: scale(1.1);
+}
+
+.minha-imagem7 {
+  width: 600px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid black;
+  display: block;
+  margin: 0 auto;
+}
+.minha-imagem7 {
+  transition: 0.3s;
+}
+
+.minha-imagem7:hover {
+  transform: scale(1.1);
+}
+
+body {
+  margin: 0;
+  height: auto;
+  background: linear-gradient(ghostwhite, darkgray);
+}
